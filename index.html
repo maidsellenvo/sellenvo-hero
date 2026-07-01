@@ -1,0 +1,253 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Sellenvo Hero E</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Roboto:wght@400;500;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --core-blue:#004dc7;--growth-teal:#39b68b;--graphite:#212430;--navy:#0a1124;
+  --font-display:"Instrument Serif",Georgia,serif;--font-body:"Roboto",system-ui,sans-serif;
+  --font-ui:"Poppins",system-ui,sans-serif;--maxw:1340px;--pad:48px;
+  --grad-cta:linear-gradient(95deg,#34c08f 0%,#22a6a6 38%,#1278cf 72%,#004dc7 100%);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font-body);color:#fff;background:#070c18;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}svg{display:block}
+
+/* ---------- white nav ---------- */
+.nav{background:#fff;border-bottom:1px solid #eef1f6}
+.nav .in{max-width:1440px;margin:0 auto;padding:14px 40px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.brand{display:flex;align-items:center;gap:11px}
+.brand .mark{width:34px;height:34px}
+.brand .word{font-weight:700;font-size:22px;letter-spacing:-.01em;color:#141a2b;line-height:1}
+.brand .word small{display:block;font-weight:400;font-size:9px;letter-spacing:.02em;color:#8a93a6;margin-top:2px}
+.navlinks{display:flex;align-items:center;gap:30px;font-size:15px;color:#3b4358;font-family:var(--font-ui);font-weight:500}
+.navlinks a{display:inline-flex;align-items:center;gap:6px;transition:color .2s}
+.navlinks a:hover{color:#141a2b}
+.navlinks a.has::after{content:"";width:5px;height:5px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:translateY(-2px) rotate(45deg);opacity:.6}
+.navr{display:flex;align-items:center;gap:24px}
+.navr .signin{font-family:var(--font-ui);font-weight:500;font-size:15px;color:#3b4358}
+.navr .signin:hover{color:#141a2b}
+.navcta{font-family:var(--font-ui);font-weight:600;font-size:14.5px;color:#fff;border:none;border-radius:10px;
+  padding:11px 22px;cursor:pointer;background:var(--grad-cta);background-size:150% 100%;
+  box-shadow:0 6px 18px rgba(0,77,199,.28);transition:transform .2s,box-shadow .3s}
+.navcta:hover{transform:translateY(-1px);box-shadow:0 10px 26px rgba(57,182,139,.4)}
+
+/* ---------- hero shell ---------- */
+.hero{position:relative;overflow:hidden;min-height:752px;
+  background:
+    radial-gradient(900px 520px at 18% 4%, rgba(57,182,139,.10), transparent 55%),
+    radial-gradient(1100px 760px at 92% 30%, rgba(0,77,199,.22), transparent 58%),
+    radial-gradient(700px 500px at 60% 100%, rgba(34,166,166,.10), transparent 60%),
+    linear-gradient(165deg,#0b1430 0%,#0a1024 50%,#070b16 100%);}
+.hero .in{position:relative;z-index:6;max-width:var(--maxw);margin:0 auto;padding:46px var(--pad) 48px;
+  display:grid;align-items:center;gap:40px}
+.left{max-width:560px}
+
+/* eyebrow pill */
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--font-ui);font-weight:600;
+  font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#9be3c6;
+  border:1px solid rgba(57,182,139,.35);border-radius:999px;padding:8px 16px;margin-bottom:20px;
+  background:rgba(57,182,139,.06)}
+.eyebrow .d{width:7px;height:7px;border-radius:50%;background:#39b68b;box-shadow:0 0 10px #39b68b}
+
+h1.head{font-family:var(--font-display);font-weight:400;line-height:1.04;letter-spacing:-.005em;
+  color:#fff;font-size:clamp(40px,4.3vw,60px);margin-bottom:18px}
+h1.head .accent{font-style:italic;background:linear-gradient(96deg,#5fe0bd,#46b6e8 48%,#5a8bff);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:17px;line-height:1.5;color:rgba(255,255,255,.72);max-width:460px;margin-bottom:26px}
+
+.cta-row{display:flex;align-items:center;gap:24px;flex-wrap:wrap;margin-bottom:30px}
+.btn-demo{position:relative;overflow:hidden;font-family:var(--font-ui);font-weight:600;font-size:15.5px;color:#fff;
+  border:none;border-radius:12px;padding:15px 30px;cursor:pointer;display:inline-flex;align-items:center;gap:11px;
+  background:var(--grad-cta);background-size:150% 100%;background-position:0% 50%;
+  box-shadow:0 12px 30px rgba(0,77,199,.34);animation:drift 7s ease-in-out infinite alternate;
+  transition:transform .2s,box-shadow .3s}
+.btn-demo:hover{transform:translateY(-2px);box-shadow:0 16px 38px rgba(57,182,139,.42)}
+@keyframes drift{0%{background-position:0% 50%}100%{background-position:100% 50%}}
+.btn-demo::after{content:"";position:absolute;top:0;left:-60%;width:45%;height:100%;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.28),transparent);transform:skewX(-18deg);
+  animation:sweep 6s ease-in-out infinite}
+@keyframes sweep{0%,74%{left:-60%}90%{left:130%}100%{left:130%}}
+.btn-demo .arr{transition:transform .25s}.btn-demo:hover .arr{transform:translateX(4px)}
+.btn-link{font-family:var(--font-ui);font-weight:500;font-size:15.5px;color:#fff;display:inline-flex;align-items:center;gap:12px;cursor:pointer}
+.btn-link .play{width:34px;height:34px;border-radius:50%;border:1.5px solid rgba(255,255,255,.4);display:grid;place-items:center;transition:border-color .2s,background .2s}
+.btn-link:hover .play{border-color:#5fe0bd;background:rgba(57,182,139,.12)}
+.btn-link.arrow .ar{transition:transform .25s}.btn-link.arrow:hover .ar{transform:translateX(4px)}
+
+/* stats: inline row */
+.stats{display:flex;gap:42px;flex-wrap:wrap}
+.stats.bordered .s{border-left:1px solid rgba(255,255,255,.14);padding-left:18px}
+.stats .s .n{font-family:var(--font-ui);font-weight:600;font-size:26px;color:#fff;letter-spacing:-.01em;display:flex;align-items:center;gap:8px}
+.stats .s .l{font-family:var(--font-ui);font-weight:500;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-top:5px}
+.stats .s .n .tic{color:#5fe0bd}
+.stats.tight{gap:16px}.stats.tight .n{font-size:23px}.stats.tight .l{font-size:10px;letter-spacing:.06em}
+
+/* stats: with circular icons (V1) */
+.stats-ic{display:flex;gap:22px;flex-wrap:wrap}
+.stats-ic .s{display:flex;align-items:center;gap:12px}
+.stats-ic .ic{width:46px;height:46px;border-radius:50%;border:1px solid rgba(95,224,189,.4);display:grid;place-items:center;color:#7fe3c0;flex:none}
+.stats-ic .n{font-family:var(--font-ui);font-weight:600;font-size:23px;color:#fff;line-height:1.05}
+.stats-ic .l{font-size:11.5px;color:rgba(255,255,255,.6);line-height:1.25;margin-top:2px}
+
+/* one greyed floating node */
+.float-node{position:absolute;z-index:3;pointer-events:none;will-change:transform;opacity:.5}
+.float-node svg{width:100%;height:100%}
+
+/* ---------- dark dashboard primitives ---------- */
+.panel{background:linear-gradient(180deg,rgba(22,32,56,.92),rgba(13,20,38,.92));
+  border:1px solid rgba(255,255,255,.08);border-radius:16px;
+  box-shadow:0 40px 90px rgba(2,10,30,.55);backdrop-filter:blur(6px)}
+.glass{background:linear-gradient(180deg,rgba(28,41,70,.74),rgba(14,22,44,.7));border:1px solid rgba(130,162,215,.22);border-radius:16px;box-shadow:0 30px 70px rgba(2,10,30,.5);backdrop-filter:blur(10px);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.glass:hover{transform:translateY(-5px);box-shadow:0 46px 92px rgba(2,10,30,.62);border-color:rgba(140,175,235,.34)}
+.glink{cursor:pointer;transition:filter .2s}.glink:hover{filter:brightness(1.25)}
+.gbtn{cursor:pointer;transition:transform .15s,box-shadow .2s}.gbtn:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(57,182,139,.34)}
+.kpi{background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:11px 12px}
+.kpi .k{font-family:var(--font-ui);font-size:10.5px;color:rgba(255,255,255,.5);letter-spacing:.03em}
+.kpi .v{font-family:var(--font-ui);font-weight:600;font-size:20px;color:#fff;margin-top:5px}
+.kpi .dlt{font-family:var(--font-ui);font-weight:500;font-size:11px;color:#5fe0bd;margin-top:3px}
+.side{display:flex;flex-direction:column;gap:3px;font-family:var(--font-ui);font-size:12.5px}
+.side .it{display:flex;align-items:center;gap:9px;padding:8px 11px;border-radius:8px;color:rgba(255,255,255,.62)}
+.side .it.on{background:rgba(57,182,139,.14);color:#bff0dd}
+.side .it svg{opacity:.8}
+.cardlabel{font-family:var(--font-ui);font-weight:600;font-size:12.5px;color:rgba(255,255,255,.92)}
+.muted{color:rgba(255,255,255,.5)}
+.tic{color:#5fe0bd}
+
+/* channel chip */
+.chip{display:inline-flex;align-items:center;gap:9px;background:rgba(16,24,44,.9);
+  border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:9px 14px;
+  font-family:var(--font-ui);font-weight:600;font-size:14px;color:#fff;box-shadow:0 12px 30px rgba(0,0,0,.4)}
+.chip .lg{width:20px;height:20px;border-radius:5px;display:grid;place-items:center;font-size:11px;font-weight:800;color:#fff}
+
+@media (max-width:1080px){
+  :root{--pad:22px}
+  .navlinks{display:none}
+  .hero{min-height:auto!important}
+  .hero .in{grid-template-columns:1fr!important}
+  /* show the right-hand cluster, stacked vertically */
+  .rightwrap{display:block!important;position:static!important;height:auto!important;width:100%!important;margin-top:30px}
+  /* sidebar-dashboard heroes (A,B) do not stack well: keep text-only on mobile */
+  .rightwrap:has(.panel){display:none!important}
+  /* unwrap Option E's scaled stage */
+  .rightwrap > div[style*="scale("]{position:static!important;transform:none!important;width:100%!important;height:auto!important}
+  /* stack floating glass cards full width */
+  .rightwrap .glass{position:static!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;transform:none!important;width:auto!important;max-width:none!important;margin:0 0 14px 0!important}
+  /* dashboard panel (A,B): full width, scroll if needed */
+  .rightwrap .panel{position:static!important;left:auto!important;top:auto!important;width:100%!important;transform:none!important;overflow-x:auto!important}
+  /* channel chips (A): simple inline row above the panel */
+  .rightwrap .chip{position:static!important;display:inline-flex!important;margin:0 8px 10px 0!important}
+  /* drop desktop-only decorations on mobile */
+  .float-node{display:none!important}
+  .rightwrap svg[style*="inset:0"]{display:none!important}
+  .rightwrap [style*="letter-spacing:.18em"]{display:none!important}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="sv-grad" x1="48" y1="6" x2="48" y2="90" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#5fd0a6"/><stop offset="0.45" stop-color="#39b68b"/><stop offset="1" stop-color="#004dc7"/>
+  </linearGradient>
+  <linearGradient id="sv-grey" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#9fb4d8"/><stop offset="1" stop-color="#5d7196"/>
+  </linearGradient>
+  <!-- brand mark: rounded-square diamond grid (nav logo) -->
+  <symbol id="sv-node" viewBox="0 0 96 96"><g transform="translate(21,21) rotate(45 27 27)">
+    <rect x="0" y="0" width="12" height="12" rx="4"/><rect x="18" y="0" width="12" height="12" rx="4"/><rect x="36" y="0" width="12" height="12" rx="4"/><rect x="54" y="0" width="12" height="12" rx="4"/><rect x="0" y="18" width="12" height="12" rx="4"/><rect x="18" y="18" width="12" height="12" rx="4"/><rect x="36" y="18" width="12" height="12" rx="4"/><rect x="54" y="18" width="12" height="12" rx="4"/><rect x="0" y="36" width="12" height="12" rx="4"/><rect x="18" y="36" width="12" height="12" rx="4"/><rect x="36" y="36" width="12" height="12" rx="4"/><rect x="54" y="36" width="12" height="12" rx="4"/><rect x="0" y="54" width="12" height="12" rx="4"/><rect x="18" y="54" width="12" height="12" rx="4"/><rect x="36" y="54" width="12" height="12" rx="4"/><rect x="54" y="54" width="12" height="12" rx="4"/>
+  </g></symbol>
+  <!-- decorative dot-grid diamond (floating node) -->
+  <symbol id="sv-dot" viewBox="0 0 120 120">
+    <rect x="14" y="14" width="92" height="92" rx="22" transform="rotate(45 60 60)" fill="rgba(120,150,210,.06)" stroke="rgba(150,175,220,.18)" stroke-width="1"/>
+    <g transform="rotate(45 60 60)" fill="url(#sv-grey)"><circle cx="38" cy="38" r="3.4"/><circle cx="53" cy="38" r="3.4"/><circle cx="68" cy="38" r="3.4"/><circle cx="83" cy="38" r="3.4"/><circle cx="38" cy="53" r="3.4"/><circle cx="53" cy="53" r="3.4"/><circle cx="68" cy="53" r="3.4"/><circle cx="83" cy="53" r="3.4"/><circle cx="38" cy="68" r="3.4"/><circle cx="53" cy="68" r="3.4"/><circle cx="68" cy="68" r="3.4"/><circle cx="83" cy="68" r="3.4"/><circle cx="38" cy="83" r="3.4"/><circle cx="53" cy="83" r="3.4"/><circle cx="68" cy="83" r="3.4"/><circle cx="83" cy="83" r="3.4"/></g>
+  </symbol>
+</defs></svg>
+
+<nav class="nav"><div class="in">
+  <a class="brand" href="#">
+    <span class="mark"><svg viewBox="0 0 96 96"><use href="#sv-node" fill="url(#sv-grad)"/></svg></span>
+    <span class="word">Sellenvo<small>Sell Everywhere</small></span>
+  </a>
+  <div class="navlinks">
+    <a class="has" href="#">Solutions</a><a href="#">Integrations</a><a href="#">Pricing</a>
+    <a class="has" href="#">Resources</a><a href="#">About</a>
+  </div>
+  <div class="navr"><a class="signin" href="#">Sign in</a><button class="navcta">Book a demo</button></div>
+</div></nav>
+
+<section class="hero">
+  <div class="in" style="grid-template-columns:minmax(0,460px) 1fr">
+    <div class="left">
+      <span class="eyebrow"><span class="d"></span>Pay as you grow &middot; No contracts</span>
+      <h1 class="head">Everything you need to <span class="accent">Sell Everywhere</span></h1>
+      <p class="sub">Your central hub for multi-channel e-commerce. List, sync, fulfil and report across every marketplace from one place.</p>
+      <div class="cta-row">
+        <button class="btn-demo">Book a demo <svg class="arr" width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <span class="btn-link"><span class="play"><svg width="13" height="13" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span> See how it works</span>
+      </div>
+      <div class="stats bordered">
+        <div class="s"><div class="n">500+</div><div class="l">Brands trust Sellenvo</div></div>
+        <div class="s"><div class="n">99.9%</div><div class="l">Sync accuracy</div></div>
+        <div class="s"><div class="n">36M+</div><div class="l">Orders processed</div></div>
+      </div>
+    </div>
+
+    <div class="rightwrap" style="position:relative;height:578px;align-self:end"><div style="position:absolute;top:0;left:0;width:117.6%;height:680px;transform:scale(.85);transform-origin:top left">
+      <div class="float-node" id="floatNode" style="left:41%;top:60%;width:118px;height:118px;z-index:4"><svg viewBox="0 0 120 120"><use href="#sv-dot"/></svg></div>
+      <svg style="position:absolute;inset:0;width:100%;height:100%;z-index:0;opacity:.5" viewBox="0 0 700 660" preserveAspectRatio="none">
+        <ellipse cx="360" cy="330" rx="300" ry="150" fill="none" stroke="rgba(120,160,220,.18)" stroke-width="1" stroke-dasharray="3 7"/>
+        <ellipse cx="360" cy="330" rx="220" ry="250" fill="none" stroke="rgba(57,182,139,.14)" stroke-width="1" stroke-dasharray="3 7"/>
+      </svg>
+
+      <div class="glass" style="position:absolute;left:30%;top:2%;width:320px;padding:16px 18px">
+        <div style="display:flex;justify-content:space-between;align-items:center"><div class="cardlabel" style="font-size:14px">Overview</div><span class="muted" style="font-size:10px;border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:3px 7px">Last 30 days &#9662;</span></div>
+        <div class="muted" style="font-size:10.5px;margin-top:10px">Total Revenue</div>
+        <div style="font-family:var(--font-ui);font-weight:600;font-size:24px">$1,248,980 <span class="tic" style="font-size:12px">&#8599; 18.6%</span></div>
+        <div style="margin-top:6px"><svg width="100%" viewBox="0 0 320 120" preserveAspectRatio="none" style="display:block"><defs><linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a8bff" stop-opacity=".28"/><stop offset="1" stop-color="#5a8bff" stop-opacity="0"/></linearGradient></defs><path d="M 0.0 106.2 L 32.0 98.3 L 64.0 102.2 L 96.0 84.6 L 128.0 90.5 L 160.0 72.8 L 192.0 65.0 L 224.0 68.9 L 256.0 51.3 L 288.0 35.6 L 320.0 20.9 L 320.0 120.0 L 0 120.0 Z" fill="url(#ag)"/><path d="M 0.0 106.2 L 32.0 98.3 L 64.0 102.2 L 96.0 84.6 L 128.0 90.5 L 160.0 72.8 L 192.0 65.0 L 224.0 68.9 L 256.0 51.3 L 288.0 35.6 L 320.0 20.9" fill="none" stroke="#5a8bff" stroke-width="2"/></svg></div>
+      </div>
+
+      <div class="glass" style="position:absolute;right:0;top:16%;width:235px;padding:16px 18px">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px"><div class="cardlabel" style="font-size:14px">Orders</div><b style="font-family:var(--font-ui);font-size:18px">2,480</b></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;font-family:var(--font-ui);font-size:12.5px;color:rgba(255,255,255,.78);padding:7px 0"><span>&#9745; New</span><b style="color:#fff">1,126</b></div><div style="display:flex;align-items:center;justify-content:space-between;font-family:var(--font-ui);font-size:12.5px;color:rgba(255,255,255,.78);padding:7px 0"><span>&#9745; Processing</span><b style="color:#fff">982</b></div><div style="display:flex;align-items:center;justify-content:space-between;font-family:var(--font-ui);font-size:12.5px;color:rgba(255,255,255,.78);padding:7px 0"><span>&#9745; Shipped</span><b style="color:#fff">372</b></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;font-family:var(--font-ui);font-size:12px;color:#7fbaff;padding-top:8px;cursor:pointer" class="glink">View all orders <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="#7fbaff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      </div>
+
+      <div class="glass" style="position:absolute;right:4%;top:44%;width:285px;padding:16px 18px;z-index:3">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><div class="cardlabel" style="font-size:14px">Inventory Sync</div><span style="font-family:var(--font-ui);font-size:11px;font-weight:600;color:#0b1430;background:#5fe0bd;border-radius:6px;padding:3px 8px">98.6%</span></div>
+        <div style="display:flex;justify-content:space-between;font-family:var(--font-ui);font-size:12.5px;color:rgba(255,255,255,.78);padding:7px 0;border-bottom:1px solid rgba(255,255,255,.05)"><span>Products</span><b style="color:#fff">24,532</b></div><div style="display:flex;justify-content:space-between;font-family:var(--font-ui);font-size:12.5px;color:rgba(255,255,255,.78);padding:7px 0;border-bottom:1px solid rgba(255,255,255,.05)"><span>In Stock</span><b style="color:#fff">19,842</b></div><div style="display:flex;justify-content:space-between;font-family:var(--font-ui);font-size:12.5px;color:rgba(255,255,255,.78);padding:7px 0;border-bottom:1px solid rgba(255,255,255,.05)"><span>Low Stock</span><b style="color:#fff">642</b></div><div style="display:flex;justify-content:space-between;font-family:var(--font-ui);font-size:12.5px;color:rgba(255,255,255,.78);padding:7px 0;border-bottom:1px solid rgba(255,255,255,.05)"><span>Out of Stock</span><b style="color:#fff">48</b></div>
+        <div style="display:flex;align-items:center;gap:7px;font-family:var(--font-ui);font-size:11px;color:#5fe0bd;margin-top:10px">All channels synchronized <span>&#10003;</span></div>
+      </div>
+
+      <div class="glass" style="position:absolute;left:12%;top:36%;width:245px;padding:16px 18px;z-index:5">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px"><div class="cardlabel" style="font-size:14px">AI Listing Creation</div><span style="color:#7fe3c0">&#10022;</span></div>
+        <div style="display:flex;gap:10px;margin-bottom:10px"><div style="width:48px;height:48px;border-radius:9px;background:#2a3550;display:grid;place-items:center;color:#8ea3c6"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 10V6a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4"/><path d="M5 10h14v5H5z"/><path d="M7 15v4M17 15v4"/></svg></div><div><div style="font-family:var(--font-ui);font-weight:600;font-size:13px">Modern Accent Chair</div><div class="muted" style="font-size:10.5px">SKU: MAC-001</div></div></div>
+        <div style="display:flex;align-items:center;gap:7px;font-family:var(--font-ui);font-size:11.5px;color:rgba(255,255,255,.8);padding:3px 0"><span style="color:#5fe0bd">&#10003;</span>Title generated</div><div style="display:flex;align-items:center;gap:7px;font-family:var(--font-ui);font-size:11.5px;color:rgba(255,255,255,.8);padding:3px 0"><span style="color:#5fe0bd">&#10003;</span>Description optimized</div><div style="display:flex;align-items:center;gap:7px;font-family:var(--font-ui);font-size:11.5px;color:rgba(255,255,255,.8);padding:3px 0"><span style="color:#5fe0bd">&#10003;</span>Keywords added</div><div style="display:flex;align-items:center;gap:7px;font-family:var(--font-ui);font-size:11.5px;color:rgba(255,255,255,.8);padding:3px 0"><span style="color:#5fe0bd">&#10003;</span>Images enhanced</div>
+        <button class="gbtn" style="width:100%;margin-top:10px;border:none;border-radius:9px;padding:9px;font-family:var(--font-ui);font-weight:600;font-size:12px;color:#fff;background:var(--grad-cta)">Publish to channels</button>
+      </div>
+
+      <div class="glass" style="position:absolute;left:8%;bottom:0%;width:300px;padding:16px 18px">
+        <div class="cardlabel" style="font-size:14px;margin-bottom:12px">Channel Integrations</div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap"><span style="display:inline-flex;align-items:center;gap:6px;padding:5px 9px;border-radius:8px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);font-family:var(--font-ui);font-size:9.5px;font-weight:600;color:#fff"><i style="width:7px;height:7px;border-radius:2px;background:#ff9900"></i>Amazon</span><span style="display:inline-flex;align-items:center;gap:6px;padding:5px 9px;border-radius:8px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);font-family:var(--font-ui);font-size:9.5px;font-weight:600;color:#fff"><i style="width:7px;height:7px;border-radius:2px;background:#7aa5ff"></i>eBay</span><span style="display:inline-flex;align-items:center;gap:6px;padding:5px 9px;border-radius:8px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);font-family:var(--font-ui);font-size:9.5px;font-weight:600;color:#fff"><i style="width:7px;height:7px;border-radius:2px;background:#4d9bff"></i>Walmart</span><span style="display:inline-flex;align-items:center;gap:6px;padding:5px 9px;border-radius:8px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);font-family:var(--font-ui);font-size:9.5px;font-weight:600;color:#fff"><i style="width:7px;height:7px;border-radius:2px;background:#5fc27e"></i>Shopify</span><span style="display:inline-flex;align-items:center;gap:6px;padding:5px 9px;border-radius:8px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);font-family:var(--font-ui);font-size:9.5px;font-weight:600;color:#fff"><i style="width:7px;height:7px;border-radius:2px;background:#25f4ee"></i>TikTok</span></div>
+        <div style="display:flex;align-items:center;gap:7px;font-family:var(--font-ui);font-size:11px;color:#5fe0bd;margin-top:12px"><span style="width:7px;height:7px;border-radius:50%;background:#5fe0bd;display:inline-block"></span>All channels connected</div>
+      </div>
+
+      <div style="position:absolute;left:30%;bottom:-2%;display:flex;align-items:center;gap:9px;font-family:var(--font-ui);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.55)"><span style="width:9px;height:9px;border-radius:50%;background:#2cf0c0;box-shadow:0 0 12px #2cf0c0"></span>Connected ecosystem</div></div>
+    </div>
+  </div>
+</section>
+
+<script>
+const RED=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+(function(){
+  const node=document.getElementById('floatNode'); if(!node) return;
+  const hero=node.closest('.hero'); let mx=0,my=0,px=0,py=0,t=0;
+  hero.addEventListener('mousemove',e=>{const r=hero.getBoundingClientRect();
+    mx=(e.clientX-r.left)/r.width-0.5;my=(e.clientY-r.top)/r.height-0.5;});
+  hero.addEventListener('mouseleave',()=>{mx=my=0;});
+  function f(){t+=0.016;const fy=Math.sin(t*0.5)*12,fx=Math.cos(t*0.36)*9,ro=Math.sin(t*0.26)*4;
+    px+=((mx*22)-px)*0.05;py+=((my*22)-py)*0.05;
+    node.style.transform=`translate(${fx+px}px,${fy+py}px) rotate(${ro}deg)`;requestAnimationFrame(f);}
+  if(RED){node.style.transform='none';}else requestAnimationFrame(f);
+})();
+</script>
+</body></html>
